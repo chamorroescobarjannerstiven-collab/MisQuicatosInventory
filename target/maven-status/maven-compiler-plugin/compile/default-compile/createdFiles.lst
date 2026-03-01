@@ -1,0 +1,4 @@
+com\quicatos\controller\InventarioServlet.class
+com\quicatos\misquicatosinventory\JakartaRestConfiguration.class
+com\quicatos\model\Producto.class
+com\quicatos\misquicatosinventory\resources\JakartaEE10Resource.class
